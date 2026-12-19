@@ -1,0 +1,7 @@
+{
+  "item.totem.use": {
+    "sounds": [
+      { "name": "minecraft:item/totem/use", "volume": 0.7 }
+    ]
+  }
+}
